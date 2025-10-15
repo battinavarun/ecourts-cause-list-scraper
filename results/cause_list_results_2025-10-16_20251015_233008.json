@@ -1,0 +1,411 @@
+{
+  "status": "success",
+  "message": "Successfully downloaded 3 new PDF files",
+  "downloaded_files": [
+    {
+      "filename": "cause_list_2025-10-16_2382.pdf",
+      "filepath": "downloads\\cause_list_2025-10-16_2382.pdf",
+      "url": "https://cdnbbsr.s3waas.gov.in/s3ec0238ed162a0dbef7b3fe0f628aa08b/uploads/2024/11/2024112082-1.pdf",
+      "name": "Cause List PDF",
+      "size": 407163,
+      "status": "downloaded"
+    },
+    {
+      "filename": "cause_list_2025-10-16_6541.pdf",
+      "filepath": "downloads\\cause_list_2025-10-16_6541.pdf",
+      "url": "https://cdnbbsr.s3waas.gov.in/s3ec0238ed162a0dbef7b3fe0f628aa08b/uploads/2024/10/2024102550.pdf",
+      "name": "Cause List PDF",
+      "size": 147906,
+      "status": "downloaded"
+    },
+    {
+      "filename": "cause_list_2025-10-16_9520.pdf",
+      "filepath": "downloads\\cause_list_2025-10-16_9520.pdf",
+      "url": "https://cdnbbsr.s3waas.gov.in/s3ec0238ed162a0dbef7b3fe0f628aa08b/uploads/2024/06/2024060455.pdf",
+      "name": "Cause List PDF",
+      "size": 1837532,
+      "status": "downloaded"
+    }
+  ],
+  "found_links": [
+    {
+      "url": "https://newdelhi.dcourts.gov.in/list-of-judges/",
+      "text": "List of Judges",
+      "type": "page"
+    },
+    {
+      "url": "https://newdelhi.dcourts.gov.in/holiday-list/",
+      "text": "Holiday List",
+      "type": "page"
+    },
+    {
+      "url": "https://newdelhi.dcourts.gov.in",
+      "text": "Court Order",
+      "type": "page"
+    },
+    {
+      "url": "https://newdelhi.dcourts.gov.in/court-orders-search-by-order-date/",
+      "text": "Order Date",
+      "type": "page"
+    },
+    {
+      "url": "https://newdelhi.dcourts.gov.in/cause-list-%e2%81%84-daily-board/",
+      "text": "Cause List",
+      "type": "page"
+    },
+    {
+      "url": "https://cdnbbsr.s3waas.gov.in/s3ec0238ed162a0dbef7b3fe0f628aa08b/uploads/2024/11/2024112082-1.pdf",
+      "text": "Notification regarding designation of Special Court at Rouse Avenue Court Complex.",
+      "type": "pdf"
+    },
+    {
+      "url": "https://cdnbbsr.s3waas.gov.in/s3ec0238ed162a0dbef7b3fe0f628aa08b/uploads/2024/10/2024102550.pdf",
+      "text": "Notice regd. Designation of Senior Advocate (Sh. Narinder Paul Singh, DHJS, Retired) (PDF 513)",
+      "type": "pdf"
+    },
+    {
+      "url": "https://cdnbbsr.s3waas.gov.in/s3ec0238ed162a0dbef7b3fe0f628aa08b/uploads/2024/06/2024060455.pdf",
+      "text": "Notice regarding conferment of Designation of Senior Advocate. (PDF 1.8 MB)",
+      "type": "pdf"
+    },
+    {
+      "url": "https://cdnbbsr.s3waas.gov.in/s3ec0238ed162a0dbef7b3fe0f628aa08b/uploads/2024/05/2024052481.pdf",
+      "text": "Order regd. henceforth the Court of ACMM-01in each district earmarked for dealing with all cases under the Environment Protection Act, 1986 . (PDF 586 KB)",
+      "type": "pdf"
+    },
+    {
+      "url": "https://cdnbbsr.s3waas.gov.in/s3ec0238ed162a0dbef7b3fe0f628aa08b/uploads/2024/04/2024040127.pdf",
+      "text": "Notification on extension of eFiling Rules of the Delhi High Court, 2021 to all cases of Civil Jurisdiction (including Family Court cases) and Complaint Cases in District Courts wef 01.04.24 (PDF 4MB)",
+      "type": "pdf"
+    },
+    {
+      "url": "https://cdnbbsr.s3waas.gov.in/s3ec0238ed162a0dbef7b3fe0f628aa08b/uploads/2024/01/2024012311.pdf",
+      "text": "Notification regarding Online Fine Payment in Criminal Jurisdiction at Delhi District Court.",
+      "type": "pdf"
+    },
+    {
+      "url": "https://cdnbbsr.s3waas.gov.in/s3ec0238ed162a0dbef7b3fe0f628aa08b/uploads/2023/10/2023101817.pdf",
+      "text": "Notification regarding forthcoming launch of e-filling version 3.0 in Delhi District Courts.",
+      "type": "pdf"
+    },
+    {
+      "url": "https://cdnbbsr.s3waas.gov.in/s3ec0238ed162a0dbef7b3fe0f628aa08b/uploads/2023/10/2023101659-1.pdf",
+      "text": "Notification regarding shifting of Four Courts of MM (NI Act)-01 to MM (NI Act)-04 at Patiala House Courts Complex w.e.f Wednesday, the 18th October, 2023 (PDF 1MB)",
+      "type": "pdf"
+    },
+    {
+      "url": "https://cdnbbsr.s3waas.gov.in/s3ec0238ed162a0dbef7b3fe0f628aa08b/uploads/2025/10/2025101020.pdf",
+      "text": "Order regd. Link Judicial Officers to look after the work of MACT Courts at PHC, NDD (PDF 734KB)",
+      "type": "pdf"
+    },
+    {
+      "url": "https://cdnbbsr.s3waas.gov.in/s3ec0238ed162a0dbef7b3fe0f628aa08b/uploads/2025/10/2025101085.pdf",
+      "text": "Order regd. work pertaining to National Investigation Agency ACT, 2008 in the Court of Ld. Pr. District & Sessions Judge, PHC, NDD (PDF 658 KB)",
+      "type": "pdf"
+    },
+    {
+      "url": "https://cdnbbsr.s3waas.gov.in/s3ec0238ed162a0dbef7b3fe0f628aa08b/uploads/2025/10/2025101068.pdf",
+      "text": "Order regd. urgent judicial work pertaining to Civil Jurisdiction & Criminal Jurisdiction in the Court of Ld. Pr. District & Sessions Judge, PHC, NDD (PDF 756 KB)",
+      "type": "pdf"
+    },
+    {
+      "url": "https://cdnbbsr.s3waas.gov.in/s3ec0238ed162a0dbef7b3fe0f628aa08b/uploads/2025/10/2025101040.pdf",
+      "text": "Order regd. look after the Judicial work dt. 10.10.2025 of the Court of Sh. Pranav Joshi, Ld ACJM-01 at PHC, NDD (PDF 106 KB)",
+      "type": "pdf"
+    },
+    {
+      "url": "https://cdnbbsr.s3waas.gov.in/s3ec0238ed162a0dbef7b3fe0f628aa08b/uploads/2025/10/2025100886.pdf",
+      "text": "Order regd. Authorization of Special Judge under Sec-3 of the Prevention of Corruption Act,1998 w.r.t connected offences to NIA case being RC-30/2021/NIA/2021(PDF 694 KB)",
+      "type": "pdf"
+    },
+    {
+      "url": "https://cdnbbsr.s3waas.gov.in/s3ec0238ed162a0dbef7b3fe0f628aa08b/uploads/2025/10/2025100810.pdf",
+      "text": "Modification in duty JMFC for the month of October i.e. 19.10.2025 & 22.10.2025 (PDF 107 KB)",
+      "type": "pdf"
+    },
+    {
+      "url": "https://cdnbbsr.s3waas.gov.in/s3ec0238ed162a0dbef7b3fe0f628aa08b/uploads/2025/10/2025100679.pdf",
+      "text": "Order regd. extension of Judicial Custody remands pertaining to the jurisdiction of the court of Ms. Shriya Agrawal, Ld. CJM, PHC, NDD for the month of October 2025 (PDF 90KB)",
+      "type": "pdf"
+    },
+    {
+      "url": "https://cdnbbsr.s3waas.gov.in/s3ec0238ed162a0dbef7b3fe0f628aa08b/uploads/2025/10/2025100434.pdf",
+      "text": "Order regd. look after the Judicial work dt. 04.10.2025 of the All Digital Courts (NI ACT) at PHC, NDD (PDF 106 KB)",
+      "type": "pdf"
+    },
+    {
+      "url": "https://cdnbbsr.s3waas.gov.in/s3ec0238ed162a0dbef7b3fe0f628aa08b/uploads/2025/07/2025072576.pdf",
+      "text": "Police Station Wise Magistrate",
+      "type": "pdf"
+    },
+    {
+      "url": "https://cdnbbsr.s3waas.gov.in/s3ec0238ed162a0dbef7b3fe0f628aa08b/uploads/2023/07/2023071364.pdf",
+      "text": "Links for Screen Reader Access",
+      "type": "pdf"
+    },
+    {
+      "url": "https://newdelhi.dcourts.gov.in/cause-list-⁄-daily-board/",
+      "text": "Cause List",
+      "type": "page"
+    },
+    {
+      "url": "https://ecourts.gov.in/ecourts_home/static/manuals/Case%20Management%20through%20CIS%203.0.pdf",
+      "text": "Case Management Through CIS 3.0",
+      "type": "pdf"
+    },
+    {
+      "url": "https://cdnbbsr.s3waas.gov.in/s3ec0238ed162a0dbef7b3fe0f628aa08b/uploads/2023/05/2023052949.pdf",
+      "text": "E Filling rules of Hon'ble High Court of Delhi 2021",
+      "type": "pdf"
+    },
+    {
+      "url": "https://judgments.ecourts.gov.in/pdfsearch/index.php",
+      "text": "Access eSCR from Judgements and Orders Hon'ble Supreme Court of India website Serach Portal",
+      "type": "page"
+    },
+    {
+      "url": "https://cdnbbsr.s3waas.gov.in/s3ec0238ed162a0dbef7b3fe0f628aa08b/uploads/2023/05/2023052917.pdf",
+      "text": "SOP for digital Preservation issued by Hon'ble e-Committee Supreme Court of India",
+      "type": "pdf"
+    },
+    {
+      "url": "https://cdnbbsr.s3waas.gov.in/s3ec0238ed162a0dbef7b3fe0f628aa08b/uploads/2025/09/20250927100.pdf",
+      "text": "NEW DELHI DISTRICT VC LINK",
+      "type": "pdf"
+    },
+    {
+      "url": "https://dhcbkp.nic.in/FreeText/",
+      "text": "Free Text Search in Judgments/Orders of Hon'ble Delhi High Court",
+      "type": "page"
+    },
+    {
+      "url": "https://cdnbbsr.s3waas.gov.in/s3ec0238ed162a0dbef7b3fe0f628aa08b/uploads/2025/07/2025070238.pdf",
+      "text": "Accessibility Committee",
+      "type": "pdf"
+    },
+    {
+      "url": "https://newdelhi.dcourts.gov.in/document-category/important-judgments/",
+      "text": "Important Judgments",
+      "type": "page"
+    },
+    {
+      "url": "https://cdnbbsr.s3waas.gov.in/s3ec0238ed162a0dbef7b3fe0f628aa08b/uploads/2025/10/2025100864.pdf",
+      "text": "RTI",
+      "type": "pdf"
+    },
+    {
+      "url": "https://cdnbbsr.s3waas.gov.in/s3ec0238ed162a0dbef7b3fe0f628aa08b/uploads/2025/07/2025072219.pdf",
+      "text": "Rules for RTI",
+      "type": "pdf"
+    },
+    {
+      "url": "https://newdelhi.dcourts.gov.in/about-department/history/",
+      "text": "History",
+      "type": "navigation"
+    },
+    {
+      "url": "https://newdelhi.dcourts.gov.in/former-judges/",
+      "text": "Former Judges",
+      "type": "navigation"
+    },
+    {
+      "url": "https://newdelhi.dcourts.gov.in/judges-on-leave/",
+      "text": "Judges on Leave",
+      "type": "navigation"
+    },
+    {
+      "url": "https://newdelhi.dcourts.gov.in/contact-us/",
+      "text": "Contact Us",
+      "type": "navigation"
+    },
+    {
+      "url": "https://main.sci.gov.in/",
+      "text": "Supreme Court",
+      "type": "navigation"
+    },
+    {
+      "url": "https://newdelhi.dcourts.gov.in/high-court/",
+      "text": "High Court",
+      "type": "navigation"
+    },
+    {
+      "url": "https://newdelhi.dcourts.gov.in/case-status-search-by-case-number/",
+      "text": "Case Number",
+      "type": "navigation"
+    },
+    {
+      "url": "https://newdelhi.dcourts.gov.in/case-status-search-by-case-type/",
+      "text": "Case Type",
+      "type": "navigation"
+    },
+    {
+      "url": "https://newdelhi.dcourts.gov.in/case-status-search-by-fir-number/",
+      "text": "FIR Number",
+      "type": "navigation"
+    },
+    {
+      "url": "https://newdelhi.dcourts.gov.in/case-status-search-by-filing-number/",
+      "text": "Case Code",
+      "type": "navigation"
+    },
+    {
+      "url": "https://newdelhi.dcourts.gov.in/case-status-search-by-petitioner-respondent/",
+      "text": "Party Name",
+      "type": "navigation"
+    },
+    {
+      "url": "https://newdelhi.dcourts.gov.in/case-status-search-by-advocate/",
+      "text": "Advocate Name",
+      "type": "navigation"
+    },
+    {
+      "url": "https://newdelhi.dcourts.gov.in/court-orders-search-by-case-number/",
+      "text": "Case Number",
+      "type": "navigation"
+    },
+    {
+      "url": "https://newdelhi.dcourts.gov.in/court-orders-search-by-court-number/",
+      "text": "Court Number",
+      "type": "navigation"
+    },
+    {
+      "url": "https://newdelhi.dcourts.gov.in/court-orders-search-by-party-name/",
+      "text": "Party Name",
+      "type": "navigation"
+    },
+    {
+      "url": "https://newdelhi.dcourts.gov.in/caveat-search/",
+      "text": "Caveat Search",
+      "type": "navigation"
+    },
+    {
+      "url": "https://indiacode.nic.in/",
+      "text": "India Code",
+      "type": "navigation"
+    },
+    {
+      "url": "https://newdelhi.dcourts.gov.in/documents/",
+      "text": "All Documents",
+      "type": "navigation"
+    },
+    {
+      "url": "https://newdelhi.dcourts.gov.in/document-category/circular-notices/",
+      "text": "Circular Notices",
+      "type": "navigation"
+    },
+    {
+      "url": "https://newdelhi.dcourts.gov.in/document-category/management-tools/",
+      "text": "Management Tools",
+      "type": "navigation"
+    },
+    {
+      "url": "https://newdelhi.dcourts.gov.in/document-category/notification/",
+      "text": "Notification",
+      "type": "navigation"
+    },
+    {
+      "url": "https://newdelhi.dcourts.gov.in/document-category/performance-measurement-report/",
+      "text": "Performance Measurement Report",
+      "type": "navigation"
+    },
+    {
+      "url": "https://newdelhi.dcourts.gov.in/document-category/pleaders-and-bar-association/",
+      "text": "Pleaders and Bar Association",
+      "type": "navigation"
+    },
+    {
+      "url": "https://newdelhi.dcourts.gov.in/document-category/rules-and-regulations/",
+      "text": "Rules and Regulations",
+      "type": "navigation"
+    },
+    {
+      "url": "https://newdelhi.dcourts.gov.in/document-category/statistical-reports/",
+      "text": "Statistical Reports",
+      "type": "navigation"
+    },
+    {
+      "url": "https://newdelhi.dcourts.gov.in/notice-category/tenders/",
+      "text": "Tenders",
+      "type": "navigation"
+    },
+    {
+      "url": "https://newdelhi.dcourts.gov.in/notice-category/recruitments/",
+      "text": "Recruitments",
+      "type": "navigation"
+    },
+    {
+      "url": "https://newdelhi.dcourts.gov.in/duty-magistrate/",
+      "text": "Duty Magistrate",
+      "type": "navigation"
+    },
+    {
+      "url": "https://newdelhi.dcourts.gov.in/police-station-wise-magistrate/",
+      "text": "Police Station Wise Magistrate",
+      "type": "navigation"
+    },
+    {
+      "url": "https://newdelhi.dcourts.gov.in/photo-gallery/",
+      "text": "Photo Gallery",
+      "type": "navigation"
+    },
+    {
+      "url": "https://newdelhi.dcourts.gov.in/video-gallery/",
+      "text": "Video Gallery",
+      "type": "navigation"
+    },
+    {
+      "url": "https://newdelhi.dcourts.gov.in/category/press-release/",
+      "text": "Press Release",
+      "type": "navigation"
+    },
+    {
+      "url": "https://newdelhi.dcourts.gov.in/publication-type/brochures/",
+      "text": "Brochures",
+      "type": "navigation"
+    },
+    {
+      "url": "https://newdelhi.dcourts.gov.in/publication-type/newsletters/",
+      "text": "Newsletters",
+      "type": "navigation"
+    },
+    {
+      "url": "https://newdelhi.dcourts.gov.in/feedback/",
+      "text": "Feedback",
+      "type": "navigation"
+    },
+    {
+      "url": "https://newdelhi.dcourts.gov.in/website-policies/",
+      "text": "Website Policies",
+      "type": "navigation"
+    },
+    {
+      "url": "https://newdelhi.dcourts.gov.in/disclaimer/",
+      "text": "Disclaimer",
+      "type": "navigation"
+    }
+  ],
+  "explored_pages": 3,
+  "search_date": "2025-10-16",
+  "timestamp": "2025-10-15T23:30:05.587273",
+  "console_output": [
+    "[2025-10-15 23:30:05] Starting cause list search...",
+    "[2025-10-15 23:30:05] Target date: 2025-10-16",
+    "[2025-10-15 23:30:05] Website: https://newdelhi.dcourts.gov.in/",
+    "[2025-10-15 23:30:05] Step 1: Finding links on main page...",
+    "[2025-10-15 23:30:05] Fetching Delhi Courts main page...",
+    "[2025-10-15 23:30:06] Found 71 potential links",
+    "[2025-10-15 23:30:06] Step 2: Exploring pages for PDF files...",
+    "[2025-10-15 23:30:06] Exploring page: https://newdelhi.dcourts.gov.in/list-of-judges/",
+    "[2025-10-15 23:30:06] Exploring page: https://newdelhi.dcourts.gov.in/holiday-list/",
+    "[2025-10-15 23:30:06] Exploring page: https://newdelhi.dcourts.gov.in",
+    "[2025-10-15 23:30:06] Found 25 unique PDF links",
+    "[2025-10-15 23:30:06] Step 3: Downloading PDF files...",
+    "[2025-10-15 23:30:06] Downloading: https://cdnbbsr.s3waas.gov.in/s3ec0238ed162a0dbef7b3fe0f628aa08b/uploads/2024/11/2024112082-1.pdf",
+    "[2025-10-15 23:30:07] Successfully downloaded: cause_list_2025-10-16_2382.pdf (407163 bytes)",
+    "[2025-10-15 23:30:07] Downloading: https://cdnbbsr.s3waas.gov.in/s3ec0238ed162a0dbef7b3fe0f628aa08b/uploads/2024/10/2024102550.pdf",
+    "[2025-10-15 23:30:08] Successfully downloaded: cause_list_2025-10-16_6541.pdf (147906 bytes)",
+    "[2025-10-15 23:30:08] Downloading: https://cdnbbsr.s3waas.gov.in/s3ec0238ed162a0dbef7b3fe0f628aa08b/uploads/2024/06/2024060455.pdf",
+    "[2025-10-15 23:30:08] Successfully downloaded: cause_list_2025-10-16_9520.pdf (1837532 bytes)",
+    "[2025-10-15 23:30:08] Downloaded 3 new files"
+  ]
+}

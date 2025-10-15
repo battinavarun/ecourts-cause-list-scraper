@@ -1,0 +1,344 @@
+DELHI COURTS CAUSE LIST SCRAPER RESULTS
+==================================================
+Search Date: 2025-10-16
+Timestamp: 2025-10-15 23:30:08
+Status: success
+Message: Successfully downloaded 3 new PDF files
+
+EXECUTION LOG:
+------------------------------
+[2025-10-15 23:30:05] Starting cause list search...
+[2025-10-15 23:30:05] Target date: 2025-10-16
+[2025-10-15 23:30:05] Website: https://newdelhi.dcourts.gov.in/
+[2025-10-15 23:30:05] Step 1: Finding links on main page...
+[2025-10-15 23:30:05] Fetching Delhi Courts main page...
+[2025-10-15 23:30:06] Found 71 potential links
+[2025-10-15 23:30:06] Step 2: Exploring pages for PDF files...
+[2025-10-15 23:30:06] Exploring page: https://newdelhi.dcourts.gov.in/list-of-judges/
+[2025-10-15 23:30:06] Exploring page: https://newdelhi.dcourts.gov.in/holiday-list/
+[2025-10-15 23:30:06] Exploring page: https://newdelhi.dcourts.gov.in
+[2025-10-15 23:30:06] Found 25 unique PDF links
+[2025-10-15 23:30:06] Step 3: Downloading PDF files...
+[2025-10-15 23:30:06] Downloading: https://cdnbbsr.s3waas.gov.in/s3ec0238ed162a0dbef7b3fe0f628aa08b/uploads/2024/11/2024112082-1.pdf
+[2025-10-15 23:30:07] Successfully downloaded: cause_list_2025-10-16_2382.pdf (407163 bytes)
+[2025-10-15 23:30:07] Downloading: https://cdnbbsr.s3waas.gov.in/s3ec0238ed162a0dbef7b3fe0f628aa08b/uploads/2024/10/2024102550.pdf
+[2025-10-15 23:30:08] Successfully downloaded: cause_list_2025-10-16_6541.pdf (147906 bytes)
+[2025-10-15 23:30:08] Downloading: https://cdnbbsr.s3waas.gov.in/s3ec0238ed162a0dbef7b3fe0f628aa08b/uploads/2024/06/2024060455.pdf
+[2025-10-15 23:30:08] Successfully downloaded: cause_list_2025-10-16_9520.pdf (1837532 bytes)
+[2025-10-15 23:30:08] Downloaded 3 new files
+[2025-10-15 23:30:08] Step 4: Saving results to files...
+
+FOUND LINKS (71):
+------------------------------
+Text: List of Judges
+URL: https://newdelhi.dcourts.gov.in/list-of-judges/
+Type: page
+--------------------
+Text: Holiday List
+URL: https://newdelhi.dcourts.gov.in/holiday-list/
+Type: page
+--------------------
+Text: Court Order
+URL: https://newdelhi.dcourts.gov.in
+Type: page
+--------------------
+Text: Order Date
+URL: https://newdelhi.dcourts.gov.in/court-orders-search-by-order-date/
+Type: page
+--------------------
+Text: Cause List
+URL: https://newdelhi.dcourts.gov.in/cause-list-%e2%81%84-daily-board/
+Type: page
+--------------------
+Text: Notification regarding designation of Special Court at Rouse Avenue Court Complex.
+URL: https://cdnbbsr.s3waas.gov.in/s3ec0238ed162a0dbef7b3fe0f628aa08b/uploads/2024/11/2024112082-1.pdf
+Type: pdf
+--------------------
+Text: Notice regd. Designation of Senior Advocate (Sh. Narinder Paul Singh, DHJS, Retired) (PDF 513)
+URL: https://cdnbbsr.s3waas.gov.in/s3ec0238ed162a0dbef7b3fe0f628aa08b/uploads/2024/10/2024102550.pdf
+Type: pdf
+--------------------
+Text: Notice regarding conferment of Designation of Senior Advocate. (PDF 1.8 MB)
+URL: https://cdnbbsr.s3waas.gov.in/s3ec0238ed162a0dbef7b3fe0f628aa08b/uploads/2024/06/2024060455.pdf
+Type: pdf
+--------------------
+Text: Order regd. henceforth the Court of ACMM-01in each district earmarked for dealing with all cases under the Environment Protection Act, 1986 . (PDF 586 KB)
+URL: https://cdnbbsr.s3waas.gov.in/s3ec0238ed162a0dbef7b3fe0f628aa08b/uploads/2024/05/2024052481.pdf
+Type: pdf
+--------------------
+Text: Notification on extension of eFiling Rules of the Delhi High Court, 2021 to all cases of Civil Jurisdiction (including Family Court cases) and Complaint Cases in District Courts wef 01.04.24 (PDF 4MB)
+URL: https://cdnbbsr.s3waas.gov.in/s3ec0238ed162a0dbef7b3fe0f628aa08b/uploads/2024/04/2024040127.pdf
+Type: pdf
+--------------------
+Text: Notification regarding Online Fine Payment in Criminal Jurisdiction at Delhi District Court.
+URL: https://cdnbbsr.s3waas.gov.in/s3ec0238ed162a0dbef7b3fe0f628aa08b/uploads/2024/01/2024012311.pdf
+Type: pdf
+--------------------
+Text: Notification regarding forthcoming launch of e-filling version 3.0 in Delhi District Courts.
+URL: https://cdnbbsr.s3waas.gov.in/s3ec0238ed162a0dbef7b3fe0f628aa08b/uploads/2023/10/2023101817.pdf
+Type: pdf
+--------------------
+Text: Notification regarding shifting of Four Courts of MM (NI Act)-01 to MM (NI Act)-04 at Patiala House Courts Complex w.e.f Wednesday, the 18th October, 2023 (PDF 1MB)
+URL: https://cdnbbsr.s3waas.gov.in/s3ec0238ed162a0dbef7b3fe0f628aa08b/uploads/2023/10/2023101659-1.pdf
+Type: pdf
+--------------------
+Text: Order regd. Link Judicial Officers to look after the work of MACT Courts at PHC, NDD (PDF 734KB)
+URL: https://cdnbbsr.s3waas.gov.in/s3ec0238ed162a0dbef7b3fe0f628aa08b/uploads/2025/10/2025101020.pdf
+Type: pdf
+--------------------
+Text: Order regd. work pertaining to National Investigation Agency ACT, 2008 in the Court of Ld. Pr. District & Sessions Judge, PHC, NDD (PDF 658 KB)
+URL: https://cdnbbsr.s3waas.gov.in/s3ec0238ed162a0dbef7b3fe0f628aa08b/uploads/2025/10/2025101085.pdf
+Type: pdf
+--------------------
+Text: Order regd. urgent judicial work pertaining to Civil Jurisdiction & Criminal Jurisdiction in the Court of Ld. Pr. District & Sessions Judge, PHC, NDD (PDF 756 KB)
+URL: https://cdnbbsr.s3waas.gov.in/s3ec0238ed162a0dbef7b3fe0f628aa08b/uploads/2025/10/2025101068.pdf
+Type: pdf
+--------------------
+Text: Order regd. look after the Judicial work dt. 10.10.2025 of the Court of Sh. Pranav Joshi, Ld ACJM-01 at PHC, NDD (PDF 106 KB)
+URL: https://cdnbbsr.s3waas.gov.in/s3ec0238ed162a0dbef7b3fe0f628aa08b/uploads/2025/10/2025101040.pdf
+Type: pdf
+--------------------
+Text: Order regd. Authorization of Special Judge under Sec-3 of the Prevention of Corruption Act,1998 w.r.t connected offences to NIA case being RC-30/2021/NIA/2021(PDF 694 KB)
+URL: https://cdnbbsr.s3waas.gov.in/s3ec0238ed162a0dbef7b3fe0f628aa08b/uploads/2025/10/2025100886.pdf
+Type: pdf
+--------------------
+Text: Modification in duty JMFC for the month of October i.e. 19.10.2025 & 22.10.2025 (PDF 107 KB)
+URL: https://cdnbbsr.s3waas.gov.in/s3ec0238ed162a0dbef7b3fe0f628aa08b/uploads/2025/10/2025100810.pdf
+Type: pdf
+--------------------
+Text: Order regd. extension of Judicial Custody remands pertaining to the jurisdiction of the court of Ms. Shriya Agrawal, Ld. CJM, PHC, NDD for the month of October 2025 (PDF 90KB)
+URL: https://cdnbbsr.s3waas.gov.in/s3ec0238ed162a0dbef7b3fe0f628aa08b/uploads/2025/10/2025100679.pdf
+Type: pdf
+--------------------
+Text: Order regd. look after the Judicial work dt. 04.10.2025 of the All Digital Courts (NI ACT) at PHC, NDD (PDF 106 KB)
+URL: https://cdnbbsr.s3waas.gov.in/s3ec0238ed162a0dbef7b3fe0f628aa08b/uploads/2025/10/2025100434.pdf
+Type: pdf
+--------------------
+Text: Police Station Wise Magistrate
+URL: https://cdnbbsr.s3waas.gov.in/s3ec0238ed162a0dbef7b3fe0f628aa08b/uploads/2025/07/2025072576.pdf
+Type: pdf
+--------------------
+Text: Links for Screen Reader Access
+URL: https://cdnbbsr.s3waas.gov.in/s3ec0238ed162a0dbef7b3fe0f628aa08b/uploads/2023/07/2023071364.pdf
+Type: pdf
+--------------------
+Text: Cause List
+URL: https://newdelhi.dcourts.gov.in/cause-list-⁄-daily-board/
+Type: page
+--------------------
+Text: Case Management Through CIS 3.0
+URL: https://ecourts.gov.in/ecourts_home/static/manuals/Case%20Management%20through%20CIS%203.0.pdf
+Type: pdf
+--------------------
+Text: E Filling rules of Hon'ble High Court of Delhi 2021
+URL: https://cdnbbsr.s3waas.gov.in/s3ec0238ed162a0dbef7b3fe0f628aa08b/uploads/2023/05/2023052949.pdf
+Type: pdf
+--------------------
+Text: Access eSCR from Judgements and Orders Hon'ble Supreme Court of India website Serach Portal
+URL: https://judgments.ecourts.gov.in/pdfsearch/index.php
+Type: page
+--------------------
+Text: SOP for digital Preservation issued by Hon'ble e-Committee Supreme Court of India
+URL: https://cdnbbsr.s3waas.gov.in/s3ec0238ed162a0dbef7b3fe0f628aa08b/uploads/2023/05/2023052917.pdf
+Type: pdf
+--------------------
+Text: NEW DELHI DISTRICT VC LINK
+URL: https://cdnbbsr.s3waas.gov.in/s3ec0238ed162a0dbef7b3fe0f628aa08b/uploads/2025/09/20250927100.pdf
+Type: pdf
+--------------------
+Text: Free Text Search in Judgments/Orders of Hon'ble Delhi High Court
+URL: https://dhcbkp.nic.in/FreeText/
+Type: page
+--------------------
+Text: Accessibility Committee
+URL: https://cdnbbsr.s3waas.gov.in/s3ec0238ed162a0dbef7b3fe0f628aa08b/uploads/2025/07/2025070238.pdf
+Type: pdf
+--------------------
+Text: Important Judgments
+URL: https://newdelhi.dcourts.gov.in/document-category/important-judgments/
+Type: page
+--------------------
+Text: RTI
+URL: https://cdnbbsr.s3waas.gov.in/s3ec0238ed162a0dbef7b3fe0f628aa08b/uploads/2025/10/2025100864.pdf
+Type: pdf
+--------------------
+Text: Rules for RTI
+URL: https://cdnbbsr.s3waas.gov.in/s3ec0238ed162a0dbef7b3fe0f628aa08b/uploads/2025/07/2025072219.pdf
+Type: pdf
+--------------------
+Text: History
+URL: https://newdelhi.dcourts.gov.in/about-department/history/
+Type: navigation
+--------------------
+Text: Former Judges
+URL: https://newdelhi.dcourts.gov.in/former-judges/
+Type: navigation
+--------------------
+Text: Judges on Leave
+URL: https://newdelhi.dcourts.gov.in/judges-on-leave/
+Type: navigation
+--------------------
+Text: Contact Us
+URL: https://newdelhi.dcourts.gov.in/contact-us/
+Type: navigation
+--------------------
+Text: Supreme Court
+URL: https://main.sci.gov.in/
+Type: navigation
+--------------------
+Text: High Court
+URL: https://newdelhi.dcourts.gov.in/high-court/
+Type: navigation
+--------------------
+Text: Case Number
+URL: https://newdelhi.dcourts.gov.in/case-status-search-by-case-number/
+Type: navigation
+--------------------
+Text: Case Type
+URL: https://newdelhi.dcourts.gov.in/case-status-search-by-case-type/
+Type: navigation
+--------------------
+Text: FIR Number
+URL: https://newdelhi.dcourts.gov.in/case-status-search-by-fir-number/
+Type: navigation
+--------------------
+Text: Case Code
+URL: https://newdelhi.dcourts.gov.in/case-status-search-by-filing-number/
+Type: navigation
+--------------------
+Text: Party Name
+URL: https://newdelhi.dcourts.gov.in/case-status-search-by-petitioner-respondent/
+Type: navigation
+--------------------
+Text: Advocate Name
+URL: https://newdelhi.dcourts.gov.in/case-status-search-by-advocate/
+Type: navigation
+--------------------
+Text: Case Number
+URL: https://newdelhi.dcourts.gov.in/court-orders-search-by-case-number/
+Type: navigation
+--------------------
+Text: Court Number
+URL: https://newdelhi.dcourts.gov.in/court-orders-search-by-court-number/
+Type: navigation
+--------------------
+Text: Party Name
+URL: https://newdelhi.dcourts.gov.in/court-orders-search-by-party-name/
+Type: navigation
+--------------------
+Text: Caveat Search
+URL: https://newdelhi.dcourts.gov.in/caveat-search/
+Type: navigation
+--------------------
+Text: India Code
+URL: https://indiacode.nic.in/
+Type: navigation
+--------------------
+Text: All Documents
+URL: https://newdelhi.dcourts.gov.in/documents/
+Type: navigation
+--------------------
+Text: Circular Notices
+URL: https://newdelhi.dcourts.gov.in/document-category/circular-notices/
+Type: navigation
+--------------------
+Text: Management Tools
+URL: https://newdelhi.dcourts.gov.in/document-category/management-tools/
+Type: navigation
+--------------------
+Text: Notification
+URL: https://newdelhi.dcourts.gov.in/document-category/notification/
+Type: navigation
+--------------------
+Text: Performance Measurement Report
+URL: https://newdelhi.dcourts.gov.in/document-category/performance-measurement-report/
+Type: navigation
+--------------------
+Text: Pleaders and Bar Association
+URL: https://newdelhi.dcourts.gov.in/document-category/pleaders-and-bar-association/
+Type: navigation
+--------------------
+Text: Rules and Regulations
+URL: https://newdelhi.dcourts.gov.in/document-category/rules-and-regulations/
+Type: navigation
+--------------------
+Text: Statistical Reports
+URL: https://newdelhi.dcourts.gov.in/document-category/statistical-reports/
+Type: navigation
+--------------------
+Text: Tenders
+URL: https://newdelhi.dcourts.gov.in/notice-category/tenders/
+Type: navigation
+--------------------
+Text: Recruitments
+URL: https://newdelhi.dcourts.gov.in/notice-category/recruitments/
+Type: navigation
+--------------------
+Text: Duty Magistrate
+URL: https://newdelhi.dcourts.gov.in/duty-magistrate/
+Type: navigation
+--------------------
+Text: Police Station Wise Magistrate
+URL: https://newdelhi.dcourts.gov.in/police-station-wise-magistrate/
+Type: navigation
+--------------------
+Text: Photo Gallery
+URL: https://newdelhi.dcourts.gov.in/photo-gallery/
+Type: navigation
+--------------------
+Text: Video Gallery
+URL: https://newdelhi.dcourts.gov.in/video-gallery/
+Type: navigation
+--------------------
+Text: Press Release
+URL: https://newdelhi.dcourts.gov.in/category/press-release/
+Type: navigation
+--------------------
+Text: Brochures
+URL: https://newdelhi.dcourts.gov.in/publication-type/brochures/
+Type: navigation
+--------------------
+Text: Newsletters
+URL: https://newdelhi.dcourts.gov.in/publication-type/newsletters/
+Type: navigation
+--------------------
+Text: Feedback
+URL: https://newdelhi.dcourts.gov.in/feedback/
+Type: navigation
+--------------------
+Text: Website Policies
+URL: https://newdelhi.dcourts.gov.in/website-policies/
+Type: navigation
+--------------------
+Text: Disclaimer
+URL: https://newdelhi.dcourts.gov.in/disclaimer/
+Type: navigation
+--------------------
+
+DOWNLOADED FILES (3):
+------------------------------
+Name: Cause List PDF
+Filename: cause_list_2025-10-16_2382.pdf
+Size: 407163 bytes
+Status: downloaded
+URL: https://cdnbbsr.s3waas.gov.in/s3ec0238ed162a0dbef7b3fe0f628aa08b/uploads/2024/11/2024112082-1.pdf
+--------------------
+Name: Cause List PDF
+Filename: cause_list_2025-10-16_6541.pdf
+Size: 147906 bytes
+Status: downloaded
+URL: https://cdnbbsr.s3waas.gov.in/s3ec0238ed162a0dbef7b3fe0f628aa08b/uploads/2024/10/2024102550.pdf
+--------------------
+Name: Cause List PDF
+Filename: cause_list_2025-10-16_9520.pdf
+Size: 1837532 bytes
+Status: downloaded
+URL: https://cdnbbsr.s3waas.gov.in/s3ec0238ed162a0dbef7b3fe0f628aa08b/uploads/2024/06/2024060455.pdf
+--------------------
+
+SUMMARY:
+------------------------------
+Total Links Found: 71
+Pages Explored: 3
+Files Downloaded: 3
+Total Files: 3
